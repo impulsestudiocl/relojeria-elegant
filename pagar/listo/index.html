@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pedido listo, Elegant Maipú</title>
+<meta name="description" content="Comprobante de tu pedido.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://impulsestudiocl.github.io/relojeria-elegant/pagar/listo/">
+<meta property="og:title" content="Pedido listo, Elegant Maipú">
+<meta property="og:description" content="Comprobante de tu pedido.">
+<meta property="og:image" content="https://impulsestudiocl.github.io/relojeria-elegant/compartir.jpg">
+<meta property="og:locale" content="es_CL">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../../icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&family=Hanken+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../../estilo.css">
+<script>document.documentElement.classList.add('js');(()=>{const id=u=>(u||'').match(/catalogo\/([a-z0-9-]+)\/?(?:[?#]|$)/)?.[1],pon=(u)=>{const i=id(u),e=i&&document.querySelector('[data-id="'+i+'"] .pieza__pano');if(e)e.style.viewTransitionName='pieza';return e};addEventListener('pageswap',e=>{if(e.viewTransition)pon(e.activation?.entry?.url)});addEventListener('pagereveal',e=>{if(!e.viewTransition)return;const x=pon(window.navigation?.activation?.from?.url);if(x)e.viewTransition.finished.then(()=>x.style.viewTransitionName='')})})()</script>
+<script type="module" src="../../js/listo.js"></script>
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a:not([target])"},"eagerness":"moderate"}]}</script>
+</head>
+<body class="listo" data-raiz="../../">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+<a class="logo" href="../../" aria-label="Elegant, inicio">Elegant <small>Relojería y Joyería</small></a>
+<nav class="barra__nav" aria-label="Secciones"><a href="../../catalogo/">Catálogo</a><a href="../../taller/">Taller</a><a href="../../tienda/">La tienda</a></nav>
+<button class="barra__carrito" data-abre="carrito" aria-haspopup="dialog"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h2.6l2.5 11h10.5l2.1-8H5.8"/><circle cx="9" cy="19.2" r="1.5"/><circle cx="16.6" cy="19.2" r="1.5"/></svg><span class="barra__palabra">Carrito</span><span data-cuenta hidden></span></button>
+<button class="barra__menu" data-abre="menu" aria-haspopup="dialog">Menú</button>
+</header>
+<main id="contenido">
+
+<div class="pago" data-listo hidden>
+<div class="listo__texto"><h1>Listo, <span data-nombre></span></h1><p class="listo__guia">Tu pedido te espera en la tienda.</p>
+<p>Mall Pumay, Av. 5 de Abril 33, primer piso, local 1901, Maipú<br><a class="enlace" href="https://www.google.com/maps/search/?api=1&query=Mall+Pumay+Av.+5+de+Abril+33+Maip%C3%BA" target="_blank" rel="noopener">Ver en el mapa</a></p>
+<p class="acciones"><a class="boton" data-avisa href="https://wa.me/56948482156?text=" target="_blank" rel="noopener">Avisar por WhatsApp</a><a class="enlace" href="../../catalogo/">Seguir mirando</a></p>
+<p class="pago__nota">Es un comprobante de prueba: no se cobró nada y la tienda no recibió este pedido.</p></div>
+<aside class="pago__resumen"><h2>Comprobante</h2><dl><div><dt>Orden</dt><dd data-orden></dd></div><div><dt>Fecha</dt><dd data-fecha></dd></div><div><dt>Pago</dt><dd data-medio></dd></div></dl><div data-resumen></div></aside>
+</div>
+<div class="pago" data-vacio hidden><h1>No hay un pedido reciente</h1><p><a class="boton" href="../../catalogo/">Ver el catálogo</a></p></div>
+</main>
+<footer class="pie">
+<p class="pie__grande">Primer piso, local 1901</p>
+<div class="pie__datos">
+<p>Mall Pumay, Av. 5 de Abril 33, Maipú<br><a href="https://www.google.com/maps/search/?api=1&query=Mall+Pumay+Av.+5+de+Abril+33+Maip%C3%BA" target="_blank" rel="noopener">Ver en el mapa</a></p>
+<p>WhatsApp <a href="https://wa.me/56948482156?text=Hola%2C%20los%20vi%20en%20la%20p%C3%A1gina%20y%20tengo%20una%20consulta." target="_blank" rel="noopener">+56 9 4848 2156</a><br>Atención de 10:00 a 18:00</p>
+<p><a href="https://www.instagram.com/relojeriaelegant.cl/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.tiktok.com/@relojeria.joyeria" target="_blank" rel="noopener">TikTok</a><br>Facebook: Relojería y Joyería Elegant</p>
+</div>
+<p class="pie__nota">Los relojes en 3D son modelos ilustrativos hechos en Blender a partir de las fotos de la tienda. Las marcas pertenecen a sus dueños. Propuesta de diseño de Impulse Studio, no es el sitio oficial.</p>
+</footer>
+<dialog class="panel" id="menu" aria-label="Menú"><button class="panel__cierra" data-cierra>Cerrar</button><nav><a href="../../catalogo/">Catálogo</a><a href="../../taller/">Taller</a><a href="../../tienda/">La tienda</a></nav><p><a class="boton" href="https://wa.me/56948482156?text=Hola%2C%20los%20vi%20en%20la%20p%C3%A1gina%20y%20tengo%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a></p></dialog>
+<dialog class="panel" id="carrito" aria-labelledby="carrito-t"><button class="panel__cierra" data-cierra>Cerrar</button><h2 id="carrito-t">Carrito</h2><div data-carrito data-wa="https://wa.me/56948482156?text="></div></dialog>
+<p class="oculto" role="status" data-aviso></p>
+</body>
+</html>

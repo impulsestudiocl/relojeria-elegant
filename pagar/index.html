@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pagar, Elegant Maipú</title>
+<meta name="description" content="Paga tu pedido con Webpay y retíralo en la tienda.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://impulsestudiocl.github.io/relojeria-elegant/pagar/">
+<meta property="og:title" content="Pagar, Elegant Maipú">
+<meta property="og:description" content="Paga tu pedido con Webpay y retíralo en la tienda.">
+<meta property="og:image" content="https://impulsestudiocl.github.io/relojeria-elegant/compartir.jpg">
+<meta property="og:locale" content="es_CL">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&family=Hanken+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../estilo.css">
+<script>document.documentElement.classList.add('js');(()=>{const id=u=>(u||'').match(/catalogo\/([a-z0-9-]+)\/?(?:[?#]|$)/)?.[1],pon=(u)=>{const i=id(u),e=i&&document.querySelector('[data-id="'+i+'"] .pieza__pano');if(e)e.style.viewTransitionName='pieza';return e};addEventListener('pageswap',e=>{if(e.viewTransition)pon(e.activation?.entry?.url)});addEventListener('pagereveal',e=>{if(!e.viewTransition)return;const x=pon(window.navigation?.activation?.from?.url);if(x)e.viewTransition.finished.then(()=>x.style.viewTransitionName='')})})()</script>
+<script type="module" src="../js/pagar.js"></script>
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a:not([target])"},"eagerness":"moderate"}]}</script>
+</head>
+<body class="pagar" data-raiz="../">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+<a class="logo" href="../" aria-label="Elegant, inicio">Elegant <small>Relojería y Joyería</small></a>
+<nav class="barra__nav" aria-label="Secciones"><a href="../catalogo/">Catálogo</a><a href="../taller/">Taller</a><a href="../tienda/">La tienda</a></nav>
+<button class="barra__carrito" data-abre="carrito" aria-haspopup="dialog"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h2.6l2.5 11h10.5l2.1-8H5.8"/><circle cx="9" cy="19.2" r="1.5"/><circle cx="16.6" cy="19.2" r="1.5"/></svg><span class="barra__palabra">Carrito</span><span data-cuenta hidden></span></button>
+<button class="barra__menu" data-abre="menu" aria-haspopup="dialog">Menú</button>
+</header>
+<main id="contenido">
+
+<div class="pago">
+<h1>Pagar</h1>
+<p class="pago__error" role="alert" data-error hidden></p>
+<div class="pago__vacio" data-vacio hidden><p>Tu carrito está vacío.</p><p><a class="boton" href="../catalogo/">Ver el catálogo</a></p></div>
+<form class="pago__form" data-pago>
+<fieldset><legend>Tus datos</legend>
+<label class="campo">Nombre y apellido<input name="nombre" autocomplete="name" required maxlength="80"></label>
+<label class="campo">Correo<input type="email" name="correo" autocomplete="email" required maxlength="120"></label>
+<label class="campo">Teléfono<input type="tel" name="fono" autocomplete="tel" inputmode="tel" required pattern="[0-9 +\(\)\-]{8,18}" placeholder="+56 9 1234 5678" title="Ocho dígitos o más, por ejemplo +56 9 1234 5678"></label>
+</fieldset>
+<section><h2>Entrega</h2><p><b>Retiro en la tienda, sin costo</b><br>Mall Pumay, Av. 5 de Abril 33, primer piso, local 1901, Maipú</p></section>
+<section><h2>Pago</h2><div class="medio"><p class="medio__nombre">Webpay</p><p>Crédito, débito o prepago. Pagas en la página de Transbank y vuelves aquí.</p></div></section>
+<button class="boton boton--ancho">Pagar <span data-total></span> con Webpay</button>
+<p class="pago__nota">Esta página es una propuesta: el pago es de prueba y tus datos no salen de este navegador.</p>
+</form>
+<aside class="pago__resumen"><h2>Tu pedido</h2><div data-resumen></div></aside>
+</div>
+<dialog class="webpay" data-webpay data-paso="elige" aria-labelledby="webpay-t">
+<p class="webpay__aviso">Demostración. Falta conectar la cuenta de Transbank: aquí no se cobra nada ni se piden datos de tarjeta.</p>
+<div class="webpay__caja">
+<div class="webpay__orden"><p>Relojería y Joyería Elegant</p><p data-monto></p><p>Orden <span data-orden></span></p></div>
+<div class="webpay__elige"><h2 id="webpay-t">Webpay</h2>
+<fieldset><legend>¿Con qué pagas?</legend><label><input type="radio" name="medio" value="crédito" checked><span>Crédito</span></label><label><input type="radio" name="medio" value="débito"><span>Débito</span></label><label><input type="radio" name="medio" value="prepago"><span>Prepago</span></label></fieldset>
+<button class="boton boton--ancho" data-paga="si">Simular pago aprobado</button><button class="boton boton--linea boton--ancho" data-paga="no">Simular pago rechazado</button><button class="enlace" data-cierra>Anular y volver</button></div>
+<div class="webpay__espera" role="status"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path d="M50 10v8M50 82v8M10 50h8M82 50h8"/><path class="aguja" d="M50 58V20"/></svg><p>Confirmando el pago</p></div>
+</div>
+</dialog>
+</main>
+<footer class="pie">
+<p class="pie__grande">Primer piso, local 1901</p>
+<div class="pie__datos">
+<p>Mall Pumay, Av. 5 de Abril 33, Maipú<br><a href="https://www.google.com/maps/search/?api=1&query=Mall+Pumay+Av.+5+de+Abril+33+Maip%C3%BA" target="_blank" rel="noopener">Ver en el mapa</a></p>
+<p>WhatsApp <a href="https://wa.me/56948482156?text=Hola%2C%20los%20vi%20en%20la%20p%C3%A1gina%20y%20tengo%20una%20consulta." target="_blank" rel="noopener">+56 9 4848 2156</a><br>Atención de 10:00 a 18:00</p>
+<p><a href="https://www.instagram.com/relojeriaelegant.cl/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.tiktok.com/@relojeria.joyeria" target="_blank" rel="noopener">TikTok</a><br>Facebook: Relojería y Joyería Elegant</p>
+</div>
+<p class="pie__nota">Los relojes en 3D son modelos ilustrativos hechos en Blender a partir de las fotos de la tienda. Las marcas pertenecen a sus dueños. Propuesta de diseño de Impulse Studio, no es el sitio oficial.</p>
+</footer>
+<dialog class="panel" id="menu" aria-label="Menú"><button class="panel__cierra" data-cierra>Cerrar</button><nav><a href="../catalogo/">Catálogo</a><a href="../taller/">Taller</a><a href="../tienda/">La tienda</a></nav><p><a class="boton" href="https://wa.me/56948482156?text=Hola%2C%20los%20vi%20en%20la%20p%C3%A1gina%20y%20tengo%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a></p></dialog>
+<dialog class="panel" id="carrito" aria-labelledby="carrito-t"><button class="panel__cierra" data-cierra>Cerrar</button><h2 id="carrito-t">Carrito</h2><div data-carrito data-wa="https://wa.me/56948482156?text="></div></dialog>
+<p class="oculto" role="status" data-aviso></p>
+</body>
+</html>

@@ -15,7 +15,6 @@
 <link rel="icon" href="../../icono.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&family=Hanken+Grotesk:wght@400..800&display=swap">
-<link rel="preload" href="../../letra/letra-elegant.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../estilo.css">
 <script>document.documentElement.classList.add('js');(()=>{const id=u=>(u||'').match(/catalogo\/([a-z0-9-]+)\/?(?:[?#]|$)/)?.[1],pon=(u)=>{const i=id(u),e=i&&document.querySelector('[data-id="'+i+'"] .pieza__pano');if(e)e.style.viewTransitionName='pieza';return e};addEventListener('pageswap',e=>{if(e.viewTransition)pon(e.activation?.entry?.url)});addEventListener('pagereveal',e=>{if(!e.viewTransition)return;const x=pon(window.navigation?.activation?.from?.url);if(x)e.viewTransition.finished.then(()=>x.style.viewTransitionName='')})})()</script>
 <script type="module" src="../../js/pieza.js"></script>
@@ -25,8 +24,8 @@
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="barra">
 <a class="logo" href="../../" aria-label="Elegant, inicio">Elegant <small>Relojería y Joyería</small></a>
-<nav class="barra__nav" aria-label="Secciones"><a href="../../catalogo/" aria-current="page">Catálogo</a><a href="../../taller/">Taller</a><a href="../../tienda/">La tienda</a><a href="../../publicaciones/">Publicaciones</a></nav>
-<button class="barra__lista" data-abre="lista" aria-haspopup="dialog">Mi lista <span data-cuenta hidden></span></button>
+<nav class="barra__nav" aria-label="Secciones"><a href="../../catalogo/" aria-current="page">Catálogo</a><a href="../../taller/">Taller</a><a href="../../tienda/">La tienda</a></nav>
+<button class="barra__carrito" data-abre="carrito" aria-haspopup="dialog"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h2.6l2.5 11h10.5l2.1-8H5.8"/><circle cx="9" cy="19.2" r="1.5"/><circle cx="16.6" cy="19.2" r="1.5"/></svg><span class="barra__palabra">Carrito</span><span data-cuenta hidden></span></button>
 <button class="barra__menu" data-abre="menu" aria-haspopup="dialog">Menú</button>
 </header>
 <main id="contenido">
@@ -38,23 +37,20 @@
 </div>
 <div class="ficha__datos">
 <h1>Medallas religiosas</h1>
-<span class="etiqueta etiqueta--grande" style="--c:#8a6420;--ct:#fff"><b>Oro</b><i><small>desde</small> $43.900</i></span>
-<p class="ficha__precio">Precio de su etiqueta en diciembre de 2025. Puede haber cambiado.</p>
-<p class="acciones"><a class="boton" href="https://wa.me/56948482156?text=Hola%2C%20vi%20esta%20pieza%20en%20la%20p%C3%A1gina%20y%20quiero%20saber%20si%20la%20tienen%3A%20Medallas%20religiosas." target="_blank" rel="noopener">Preguntar por WhatsApp</a><button class="enlace" data-guardar="medallas-piedra" data-texto aria-pressed="false">Agregar a mi lista</button></p>
+<p class="ficha__precio"><span class="precio precio--grande"><small>Desde</small> <span class="peso">$</span>43.900</span><span>Precio visto en la vitrina en diciembre de 2025.</span></p>
+<p class="acciones"><a class="boton" href="https://wa.me/56948482156?text=Hola%2C%20vi%20esta%20pieza%20en%20la%20p%C3%A1gina%20y%20quiero%20saber%20si%20la%20tienen%3A%20Medallas%20religiosas." target="_blank" rel="noopener">Consultar por WhatsApp</a></p>
 <dl><div><dt>Pieza</dt><dd>Colgantes</dd></div><div><dt>Precios</dt><dd>Etiquetas de $43.900 y $45.900</dd></div></dl>
-<h2>Dónde se vio</h2>
-<ul class="ficha__posts"><li><a href="../../publicaciones/#DSnHoOXjjjD"><img src="../../ig/DSnHoOXjjjD_1_m.webp" alt="" width="64" height="80" loading="lazy"><span>Joyas, billeteras y lapiceras para Navidad<br><time datetime="2025-12-23">23 de diciembre de 2025</time></span></a></li></ul>
-
+<p class="ficha__nota">Estuvo en la vitrina el 23 de diciembre de 2025: <a class="enlace" href="https://www.instagram.com/p/DSnHoOXjjjD/" target="_blank" rel="noopener">mira la publicación</a>.</p>
 </div>
 </article>
 <nav class="vecinas" aria-label="Piezas vecinas"><a href="../../catalogo/cruces-medallas/" rel="prev">Anterior<span>Cruces y medallas</span></a><a href="../../catalogo/">Todo el catálogo</a><a href="../../catalogo/billeteras-caja/" rel="next">Siguiente<span>Billeteras en caja de madera, Gino Rodinis</span></a></nav>
-<section class="otras"><h2>En la misma repisa</h2><ul class="rejilla"><li class="pieza" data-id="aros-oro" data-tipo="joyas" data-marca="Oro" data-precio="" data-fecha="2025-05-09" data-busca="oro aros de oro 14k joyas aros oro 14k en cajita de color" data-posts="DJcUzipxuLQ">
-<a href="../../catalogo/aros-oro/" style="--a:#e4e8eb;--b:#a3aab0;--t:#14171a"><span class="pieza__pano"><img class="pieza__foto" src="../../foto/aros-oro.webp" alt="Foto en la tienda: Aros de oro 14K" loading="lazy" decoding="async"><span class="etiqueta " style="--c:#8a6420;--ct:#fff"><b>Oro</b><i class="sin">Pregunta el precio</i></span></span><span class="pieza__nombre">Aros de oro 14K</span></a>
-<button class="guardar" data-guardar="aros-oro" aria-pressed="false" aria-label="Agregar a mi lista: Aros de oro 14K"><span aria-hidden="true"></span></button></li><li class="pieza" data-id="cadena-oro" data-tipo="joyas" data-marca="Oro" data-precio="" data-fecha="2025-12-23" data-busca="oro cadenas doradas gruesas joyas cadenas dorado y bicolor con brillos" data-posts="DSnHoOXjjjD" data-d3>
-<a href="../../catalogo/cadena-oro/" style="--a:#3a3633;--b:#0b0a09;--t:#fff"><span class="pieza__pano"><img class="pieza__render" src="../../render/cadena-oro_m.webp" srcset="../../render/cadena-oro_m.webp 480w, ../../render/cadena-oro.webp 880w" sizes="(max-width:700px) 46vw, 300px" width="880" height="1100" alt="Modelo 3D: Cadenas doradas gruesas" loading="lazy" decoding="async"><span class="etiqueta " style="--c:#8a6420;--ct:#fff"><b>Oro</b><i class="sin">Pregunta el precio</i></span></span><span class="pieza__nombre">Cadenas doradas gruesas</span></a>
-<button class="guardar" data-guardar="cadena-oro" aria-pressed="false" aria-label="Agregar a mi lista: Cadenas doradas gruesas"><span aria-hidden="true"></span></button></li><li class="pieza" data-id="cruces-medallas" data-tipo="joyas" data-marca="Oro" data-precio="" data-fecha="2025-12-23" data-busca="oro cruces y medallas joyas cadenas con colgante cruz y medalla" data-posts="DSnHoOXjjjD">
-<a href="../../catalogo/cruces-medallas/" style="--a:#d59a5a;--b:#8a5426;--t:#1d0f04"><span class="pieza__pano"><img class="pieza__foto" src="../../foto/cruces-medallas.webp" alt="Foto en la tienda: Cruces y medallas" loading="lazy" decoding="async"><span class="etiqueta " style="--c:#8a6420;--ct:#fff"><b>Oro</b><i class="sin">Pregunta el precio</i></span></span><span class="pieza__nombre">Cruces y medallas</span></a>
-<button class="guardar" data-guardar="cruces-medallas" aria-pressed="false" aria-label="Agregar a mi lista: Cruces y medallas"><span aria-hidden="true"></span></button></li></ul></section>
+<section class="otras"><h2>En la misma repisa</h2><ul class="rejilla"><li class="pieza" data-id="aros-oro" data-tipo="joyas" data-marca="Oro" data-precio="" data-fecha="2025-05-09" data-busca="oro aros de oro 14k joyas aros oro 14k en cajita de color" >
+<a href="../../catalogo/aros-oro/" style="--a:#e4e8eb;--b:#a3aab0;--t:#14171a"><span class="pieza__pano"><img class="pieza__foto" src="../../foto/aros-oro.webp" alt="Foto en la tienda: Aros de oro 14K" loading="lazy" decoding="async"></span><span class="pieza__pie"><span class="pieza__nombre">Aros de oro 14K</span></span></a>
+</li><li class="pieza" data-id="cadena-oro" data-tipo="joyas" data-marca="Oro" data-precio="" data-fecha="2025-12-23" data-busca="oro cadenas doradas gruesas joyas cadenas dorado y bicolor con brillos"  data-d3>
+<a href="../../catalogo/cadena-oro/" style="--a:#3a3633;--b:#0b0a09;--t:#fff"><span class="pieza__pano"><img class="pieza__render" src="../../render/cadena-oro_m.webp" srcset="../../render/cadena-oro_m.webp 480w, ../../render/cadena-oro.webp 880w" sizes="(max-width:700px) 46vw, 300px" width="880" height="1100" alt="Modelo 3D: Cadenas doradas gruesas" loading="lazy" decoding="async"></span><span class="pieza__pie"><span class="pieza__nombre">Cadenas doradas gruesas</span></span></a>
+</li><li class="pieza" data-id="cruces-medallas" data-tipo="joyas" data-marca="Oro" data-precio="" data-fecha="2025-12-23" data-busca="oro cruces y medallas joyas cadenas con colgante cruz y medalla" >
+<a href="../../catalogo/cruces-medallas/" style="--a:#d59a5a;--b:#8a5426;--t:#1d0f04"><span class="pieza__pano"><img class="pieza__foto" src="../../foto/cruces-medallas.webp" alt="Foto en la tienda: Cruces y medallas" loading="lazy" decoding="async"></span><span class="pieza__pie"><span class="pieza__nombre">Cruces y medallas</span></span></a>
+</li></ul></section>
 </main>
 <footer class="pie">
 <p class="pie__grande">Primer piso, local 1901</p>
@@ -65,7 +61,8 @@
 </div>
 <p class="pie__nota">Los relojes en 3D son modelos ilustrativos hechos en Blender a partir de las fotos de la tienda. Las marcas pertenecen a sus dueños. Propuesta de diseño de Impulse Studio, no es el sitio oficial.</p>
 </footer>
-<dialog class="panel" id="menu" aria-label="Menú"><button class="panel__cierra" data-cierra>Cerrar</button><nav><a href="../../catalogo/" aria-current="page">Catálogo</a><a href="../../taller/">Taller</a><a href="../../tienda/">La tienda</a><a href="../../publicaciones/">Publicaciones</a></nav><p><a class="boton" href="https://wa.me/56948482156?text=Hola%2C%20los%20vi%20en%20la%20p%C3%A1gina%20y%20tengo%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a></p></dialog>
-<dialog class="panel" id="lista" aria-labelledby="lista-t"><button class="panel__cierra" data-cierra>Cerrar</button><h2 id="lista-t">Mi lista</h2><div data-lista data-wa="https://wa.me/56948482156?text="></div></dialog>
+<dialog class="panel" id="menu" aria-label="Menú"><button class="panel__cierra" data-cierra>Cerrar</button><nav><a href="../../catalogo/" aria-current="page">Catálogo</a><a href="../../taller/">Taller</a><a href="../../tienda/">La tienda</a></nav><p><a class="boton" href="https://wa.me/56948482156?text=Hola%2C%20los%20vi%20en%20la%20p%C3%A1gina%20y%20tengo%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a></p></dialog>
+<dialog class="panel" id="carrito" aria-labelledby="carrito-t"><button class="panel__cierra" data-cierra>Cerrar</button><h2 id="carrito-t">Carrito</h2><div data-carrito data-wa="https://wa.me/56948482156?text="></div></dialog>
+<p class="oculto" role="status" data-aviso></p>
 </body>
 </html>
