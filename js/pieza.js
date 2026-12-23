@@ -1,0 +1,1 @@
+import{c as i}from"./chunk-FOMFTV5A.js";var a=i("[data-visor]");if(a)try{await(await import("./visor-KGJRZKCU.js")).visor(a)}catch(e){console.warn("El visor 3D no se pudo abrir",e),a.classList.add("escenario--plano");let o=i("[data-vista=foto]",a),t=i(".escenario__foto",a);o.addEventListener("click",()=>{t.hidden=!t.hidden,o.setAttribute("aria-pressed",!t.hidden)})}
